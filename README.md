@@ -118,7 +118,7 @@ The largest confusion pair in this trace is between AEROBIC and ANAEROBIC. These
 | KAN — bundled dataset holdout | 87.75% | 87.72% | Stratified 20% holdout |
 | Random Forest — earlier prototype | 87.58% | 87.32% | Split parity with the KAN run is not confirmed |
 | KAN — generated two-hour trace | 95.92% | 95.91% | Separate generated trace; not a real-sensor test |
-| Bonsai / other exploratory runs | No verified score | No verified score | No reproducible four-class result available |
+
 
 These results are not a strict head-to-head benchmark because the runs were not confirmed to use the same split and preprocessing.
 
